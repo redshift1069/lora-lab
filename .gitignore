@@ -4,3 +4,4 @@ __pycache__/
 merged_model/
 *.gguf
 output/
+output_cpu/checkpoint-*/
